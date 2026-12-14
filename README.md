@@ -80,7 +80,7 @@
 
 <div align="center">
   <p align="left">🏅 INE - Hackea la participación: Datos que construyen democracia Hackathon 2026</p>
-  <img src="https://mujeres-ine.vercel.app/img/mapa/Gif_mapa.gif" />
+  <img src="https://github.com/user-attachments/assets/08ca1ba1-f7b8-4637-8d9f-b10fdc48b39b" />
   <p align="left"> Website: https://mujeres-ine.vercel.app/</p>
 </div>
 
@@ -275,7 +275,7 @@
 
 <div align="center">
   <p align="left">🏅 INE - Hackea la participación: Datos que construyen democracia Hackathon 2026</p>
-  <img src="https://mujeres-ine.vercel.app/img/mapa/Gif_mapa.gif" />
+  <img src="https://github.com/user-attachments/assets/08ca1ba1-f7b8-4637-8d9f-b10fdc48b39b" />
   <p align="left"> Website: https://mujeres-ine.vercel.app/</p>
 </div>
 
