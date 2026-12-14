@@ -80,7 +80,8 @@
 
 <div align="center">
   <p align="left">🏅 INE - Hackea la participación: Datos que construyen democracia Hackathon 2026</p>
-  <img src="https://github.com/user-attachments/assets/4f89ff74-9b78-4b88-971b-795d65a2ef3b" />
+  <img src="https://mujeres-ine.vercel.app/img/mapa/Gif_mapa.gif" />
+  <p align="left"> Website: https://mujeres-ine.vercel.app/</p>
 </div>
 
 ###
@@ -268,6 +269,14 @@
   <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/126797148" />
   <blockquote>Esta insignia se otorgó a todos los participantes que compitieron en el Codédex Mini Holiday Hackathon 2024 del 13 al 15 de diciembre, para celebrar su innovación, creatividad y dedicación.
   </blockquote>
+</div>
+
+###
+
+<div align="center">
+  <p align="left">🏅 INE - Hackea la participación: Datos que construyen democracia Hackathon 2026</p>
+  <img src="https://mujeres-ine.vercel.app/img/mapa/Gif_mapa.gif" />
+  <p align="left"> Website: https://mujeres-ine.vercel.app/</p>
 </div>
 
 ###
