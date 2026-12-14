@@ -80,7 +80,7 @@
 
 <div align="center">
   <p align="left">🏅 INE - Hackea la participación: Datos que construyen democracia Hackathon 2026</p>
-  <img src="<img width="1864" height="903" alt="image" src="https://github.com/user-attachments/assets/4f89ff74-9b78-4b88-971b-795d65a2ef3b" />
+  <img src="https://github.com/user-attachments/assets/4f89ff74-9b78-4b88-971b-795d65a2ef3b" />
 </div>
 
 ###
