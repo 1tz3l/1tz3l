@@ -16,7 +16,7 @@
 
 ###
 
-<p align="left">- 🔭 I worked as a software engineering intern at Dalia Empower.<br>- 📚 I'm currently working on improving my Python skills for data engineering, and I recently started working with and learning routing for tool use (Groq) in AI models. <br>- ⚡ I like to expand my knowledge and soft skills by joining webinars, attending bootcamps, or exploring any available information sources.</p>
+<p align="left">- 🔭 I worked as a software engineering intern at Dalia Empower.<br>- ⚡ I like to expand my knowledge and soft skills by joining webinars, attending bootcamps, or exploring any available information sources.</p>
 
 ###
 
@@ -25,7 +25,7 @@
 ###
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/itzel-candelario-b768842b7/" target="_blank">
+  <a href="https://www.linkedin.com/in/meet-itzel-c/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
   <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=itzel.torres%20&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
@@ -204,7 +204,7 @@
 
 ###
 
-<p align="left">- 🔭 Trabajé como intern en ingeniería de software en Dalia Empower.<br>- 📚 Estoy mejorando mis habilidades en Python para ingenería de datos y aprendiendo más sobre el tema. Además, comencé a trabajar con el uso de "Tools" (Groq) en modelos IA. <br>- ⚡ Me gusta expandir mi conocimiento y mis habilidades blandas al participar en webinars, bootcamps o buscar cualquier otra fuente de información disponible.</p>  
+<p align="left">- 🔭 Trabajé como intern en ingeniería de software en Dalia Empower.<br>- ⚡ Me gusta expandir mi conocimiento y mis habilidades blandas al participar en webinars, bootcamps o buscar cualquier otra fuente de información disponible.</p>  
 ###
 
 <p align="left"></p>
@@ -212,7 +212,7 @@
 ###
 
 <div align="center">
-  <a href="www.linkedin.com/in/itzel-candelario-b768842b7" target="_blank">
+  <a href="https://www.linkedin.com/in/meet-itzel-c/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
   <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=itzel.torres%20&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
