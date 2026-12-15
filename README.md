@@ -16,7 +16,7 @@
 
 ###
 
-<p align="left">- 🔭 I worked as a Junior Software Engineer at Dalia.<br>- ⚡ I like to expand my knowledge and soft skills by joining webinars, attending bootcamps, or exploring any available information sources.</p>
+<p align="left">-⚡ I like to expand my knowledge and soft skills by joining webinars, attending bootcamps, or exploring any available information sources.</p>
 
 ###
 
@@ -212,7 +212,7 @@
 
 ###
 
-<p align="left">- 🔭 Trabajé como Junior Software Engineer en Dalia.<br>- ⚡ Me gusta expandir mi conocimiento y mis habilidades blandas al participar en webinars, bootcamps o buscar cualquier otra fuente de información disponible.</p>  
+<p align="left">-⚡ Me gusta expandir mi conocimiento y mis habilidades blandas al participar en webinars, bootcamps o buscar cualquier otra fuente de información disponible.</p>  
 ###
 
 <p align="left"></p>
